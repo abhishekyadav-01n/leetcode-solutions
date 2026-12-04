@@ -196,6 +196,7 @@ Practicing DSA consistently helps in:
 | [2409-count-days-spent-together](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [4102-count-valid-substrings-i](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/4102-count-valid-substrings-i) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Sorting
@@ -536,6 +537,7 @@ Practicing DSA consistently helps in:
 | [0658-find-k-closest-elements](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1754-largest-merge-of-two-strings](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
