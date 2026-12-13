@@ -191,6 +191,7 @@ Practicing DSA consistently helps in:
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1754-largest-merge-of-two-strings](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
