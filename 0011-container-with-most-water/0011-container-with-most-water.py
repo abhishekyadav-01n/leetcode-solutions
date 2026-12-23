@@ -1,20 +1,21 @@
 class Solution:
     def maxArea(self, height: list[int]) -> int:
-        result = 0
+        ans = 0
 
         i = 0
         j = len(height)-1
 
-        while i < j:
+        while(i < j):
             width = j - i
+            length = min(height[i] , height[j])
 
-            length = min(height[i],height[j])
+            area = length*width
 
-            result = max(result , length * width)
+            ans = max(area , ans)
 
-            if(height[i] < height[j]):
-                i += 1
-            else:
+            if(height[i] > height[j]):
                 j -= 1
-        
-        return result
+            else:
+                i += 1
+
+        return ans
