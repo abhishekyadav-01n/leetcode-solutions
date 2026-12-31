@@ -131,6 +131,7 @@ Practicing DSA consistently helps in:
 | [3731-find-missing-elements](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [4044-count-good-cyclic-rotations](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/4044-count-good-cyclic-rotations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -519,6 +520,7 @@ Practicing DSA consistently helps in:
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3364-minimum-positive-sum-subarray](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [4044-count-good-cyclic-rotations](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/4044-count-good-cyclic-rotations) |
 ## Minimax
 |  |
 | ------- |
@@ -665,6 +667,7 @@ Practicing DSA consistently helps in:
 | [0974-subarray-sums-divisible-by-k](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [3364-minimum-positive-sum-subarray](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [4044-count-good-cyclic-rotations](https://github.com/yadavabhishek001/leetcode-solutions/tree/master/4044-count-good-cyclic-rotations) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
